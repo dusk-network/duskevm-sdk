@@ -21,7 +21,6 @@ const requiredMethods = [
   "finalizeWithdrawalTransaction",
   "finalizeWithdrawalTransactionExternalProof",
   "checkWithdrawal",
-  "profileFinalizeWithdrawalTransaction",
   "anchorStateRegistryContractId",
   "gameContractId",
   "isGameProper",
