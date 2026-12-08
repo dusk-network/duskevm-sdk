@@ -4,8 +4,8 @@
 /** Source revision and digest for the imported public Dusk L1 interface. */
 export const duskL1ContractInterfaceSource = {
   "schemaVersion": 1,
-  "revision": "39301d186b62d142c25f3b780b45531beb79916d",
-  "interfaceDigestSha256": "d2abe93a341d6c1fd6b2721fc8b5842ea705274164ba6c9e387e21e816c20f4c"
+  "revision": "f7c1f34d439bee0b91bb9d04b450670864a14225",
+  "interfaceDigestSha256": "c3492e443b817c5ffb27b335d91f102bd962046f56f253d471108edb547cb7c9"
 } as const;
 
 /** Public wire-format constants owned by the L1 contracts. */
@@ -402,17 +402,6 @@ export const duskL1ContractMethods = {
       "stateMutability": "read",
       "inputs": [],
       "output": "U256"
-    },
-    "profileFinalizeWithdrawalTransaction": {
-      "name": "profileFinalizeWithdrawalTransaction",
-      "stateMutability": "write",
-      "inputs": [
-        {
-          "name": "withdrawal",
-          "rustType": "WithdrawalTransaction"
-        }
-      ],
-      "output": "FinalizeWithdrawalGasProfile"
     },
     "provenWithdrawals": {
       "name": "provenWithdrawals",

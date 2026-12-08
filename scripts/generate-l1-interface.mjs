@@ -189,10 +189,6 @@ const requiredContracts = {
       ),
       paused: signature([], "bool", "read"),
       proofMaturityDelaySeconds: signature([], "U256", "read"),
-      profileFinalizeWithdrawalTransaction: signature(
-        [["withdrawal", "WithdrawalTransaction"]],
-        "FinalizeWithdrawalGasProfile"
-      ),
       provenWithdrawals: signature(
         [
           ["withdrawal_hash", "Bytes32"],
